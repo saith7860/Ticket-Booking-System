@@ -3,7 +3,8 @@ import cors from "cors";
 import helmet from "helmet";
 import rateLimit from "express-rate-limit";
 import errorHandler from "./middlewares/errorHandler.js";
-import router from "../routes/index.js";
+import userRoute from "../routes/userRoute.js";
+import AppError from "./utils/appError.js";
 const app = express();
 
 app.use(helmet());
@@ -37,11 +38,11 @@ app.get("/api/v1/health", (req, res) => {
     timestamp: new Date().toISOString(),
   });
 });
-
+app.use('/api/v1/auth',userRoute);
 app.use((req, res, next) => {
   next(new AppError(`Cannot find endpoint ${req.originalUrl}`, 404));
 });
-app.use('api/v1',router);
+
 app.use(errorHandler);
 
 export default app;

@@ -1,8 +1,8 @@
 import express from "express";
-import { createTicket } from "../src/controllers/ticketController.js";
+import { createTicket,getTicket } from "../src/controllers/ticketController.js";
 
 const ticketRoute = express.Router();
 
 ticketRoute.post("/tickets", createTicket);
-ticketRoute.get("/tickets/id",getTicket);
+ticketRoute.get("/tickets/:id",getTicket);
 export default ticketRoute;
