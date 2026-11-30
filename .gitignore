@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Environment variables & secrets (Crucial for Express apps)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build & compilation output (if using TypeScript, Babel, etc.)
+dist/
+build/
+out/
+.tsbuildinfo
+
+# Runtime data & process managers
+pids/
+*.pid
+*.seed
+*.pid.lock
+.pm2/
+
+# Testing & coverage
+coverage/
+.nyc_output/
+
+# Caches
+.npm
+.eslintcache
+.stylelintcache
+.cache/
+.parcel-cache/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
