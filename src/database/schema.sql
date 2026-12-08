@@ -5,6 +5,12 @@ CREATE TABLE users
     email VARCHAR(255) NOT NULL,
     password VARCHAR(255) NOT NULL,
     phone varchar(20) NOT NULL,
+    is_email_verified BOOLEAN default 'FALSE',
+    refresh_token varchar(255),
+    forget_password_token varchar(255),
+     forget_password_token_expiry date,
+     email_verification_token varchar(255),
+     email_verification_token_expiry date,
     PRIMARY KEY (user_id),
     role ENUM('admin','customer','artist') default 'customer',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESAMP

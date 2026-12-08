@@ -3,7 +3,7 @@ import {
   getConcerts,
   getConcertById,
   createConcert,
-} from "../src/controllers/concertController.js";
+} from "../../controllers/concertController.js";
 
 const concertRoute = express.Router();
 

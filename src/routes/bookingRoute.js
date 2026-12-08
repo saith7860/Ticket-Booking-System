@@ -2,7 +2,7 @@ import express from "express";
 import {
   bookTickets,
   getMyBookings,
-} from "../src/controllers/bookingController.js";
+} from "../../controllers/bookingController.js";
 
 const bookingRoute = express.Router();
 

@@ -3,7 +3,7 @@ const validate = (schema) => {
     const result = schema.safeParse(req.body);
 
     if (!result.success) {
-      return res.status(400).json({
+      return res.status(422).json({
         success: false,
         status: 'fail',
         errors: result.error.issues.map((e) => ({

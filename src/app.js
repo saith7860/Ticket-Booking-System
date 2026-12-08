@@ -1,12 +1,13 @@
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
+import cookieParser from "cookie-parser";
 import rateLimit from "express-rate-limit";
 import errorHandler from "./middlewares/errorHandler.js";
-import userRoute from "../routes/userRoute.js";
+import userRoute from "./routes/userRoute.js";
 import AppError from "./utils/appError.js";
 const app = express();
-
+app.use(cookieParser())
 app.use(helmet());
 
 app.use(
